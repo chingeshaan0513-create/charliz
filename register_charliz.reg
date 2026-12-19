@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\charliz]
+@="URL:Charliz Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\charliz\shell\open\command]
+@="\"C:\\Users\\YOUR_USER\\path\\to\\project\\.venv\\Scripts\\python.exe\" \"C:\\Users\\YOUR_USER\\path\\to\\project\\protocol_handler.py\" \"%1\""
